@@ -34,3 +34,17 @@ jangan salin teks/topik referensi):
 - How a bridge deck is pushed across a river (incremental launching)
 - How a blast furnace is tapped / steel is poured
 - How an excavator is transported in pieces and rebuilt on site
+
+## Prioritas dari riset Satu Menit Jadi Tau (30 Des 2026)
+Detail: pipeline/RISET-SATU-MENIT-JADI-TAU.md. Urutan produksi:
+1. Alat berat/truk tambang berseri (kategori terlaris mereka 48-393 rb):
+   ganti ban raksasa, roda listrik tanpa gardan, bongkar total mesin,
+   rem cakram vs retarder turunan tambang, tangga hidrolik operator.
+2. Kendaraan besar mekanismenya (54-62 rb): crane menara memanjat sendiri,
+   kapal diluncurkan menyamping, blade turbin angin diangkat 100 meter,
+   dek jembatan didorong menyeberangi sungai.
+3. Bahaya listrik rumah (55-57 rb): kenapa kabel panas terbakar, grounding
+   menyelamatkan, petir masuk lewat antena, MCB vs ELCB bekerja.
+Hindari dulu: rumah tangga murni dan infrastruktur umum tanpa mekanisme
+(576-5,7 rb di referensi). Topik yang tembus di kita dibuat seri lanjutan
+dalam hitungan hari, dua versi EN+ID. Semua angka verifikasi sumber dulu.
