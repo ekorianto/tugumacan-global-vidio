@@ -1,8 +1,9 @@
 # Tugu Macan Global Video
 
 Pipeline konten video global (audiens luar negeri) untuk Tugu Macan:
-fakta unik animasi bahasa Inggris — proses bertahap yang divisualkan
-animasi bergerak, format v2 60-90 detik.
+fakta unik animasi dua bahasa — proses bertahap yang divisualkan
+animasi bergerak, format v2 60-90 detik, dirender 2 versi dari visual
+yang sama: Inggris untuk Shorts global, Indonesia untuk etalase lokal.
 
 ## Standar format (mulai 31 Des 2026)
 **Format v2 "Fakta Unik Animasi"** — arahan eko 30 Des 2026 mengikuti
@@ -10,6 +11,13 @@ referensi Animasi Word (format/naskah/durasi disamakan, isi tidak disalin):
 hook paradoks 0-3 dtk → masalah → 5-8 langkah proses, tiap langkah satu
 visual animasi bergerak → payoff tersembunyi → penutup refleksi + loop +
 CTA. Naskah Inggris 150-210 kata, durasi 60-90 detik.
+
+**Dua versi (keputusan eko 30 Des 2026 19:47 WIB):** satu set visual
+animasi, dua render — `-en` narasi+subtitle Inggris untuk YouTube
+Shorts global, `-id` narasi+subtitle Indonesia (terjemahan naskah yang
+sama) untuk TikTok/Reels/Facebook etalase. Bukan satu video subtitle
+campur. Judul/caption/hashtag, QC, dan pengukuran views 24/72 jam
+terpisah per bahasa/platform.
 Spesifikasi lengkap: `pipeline/FORMAT-FAKTA-UNIK-ANIMASI.md`
 Contoh naskah: `pipeline/CONTOH-NASKAH-V2.md`
 
@@ -27,15 +35,20 @@ Cadangan: geografi/peta, horor.
 ## Alur pipeline (script-flow)
 1. Riset topik proses — fakta REAL dari sumber tepercaya, sumber dicatat
 2. Naskah Inggris orisinal format v2 — hook paradoks, langkah berurutan,
-   payoff tersembunyi, penutup loop (150-210 kata)
-3. Voiceover satu suara kontinu, -14 LUFS
+   payoff tersembunyi, penutup loop (150-210 kata); terjemahan Indonesia
+   natural dari naskah yang sama
+3. Voiceover satu suara kontinu per versi (-en Inggris, -id Indonesia),
+   -14 LUFS tiap versi
 4. Visual animasi proses bergerak per langkah (generate AI / lisensi),
    satu gaya konsisten, bukan foto zoom
-5. Subtitle bergerak sinkron kata + hook card 0-3 dtk
-6. Render 1080x1920 (Remotion/ffmpeg), preview ringan 720p
-7. QC penuh: audio + visual seluruh durasi, overlay dalam frame
+5. Subtitle bergerak sinkron kata + hook card 0-3 dtk, per bahasa
+6. Render 1080x1920 dua versi `<slug>-en.mp4` + `<slug>-id.mp4` dari
+   visual yang sama (Remotion/ffmpeg), preview ringan 720p per versi
+7. QC penuh kedua versi terpisah: audio + visual seluruh durasi,
+   overlay dalam frame, bahasa subtitle/hook card benar
 8. Antre persetujuan eko — TIDAK upload sebelum "siap upload"
-9. Upload label AI Yes, paid promotion No; ukur views 24/72 jam,
+9. Upload -en ke Shorts, -id ke TikTok/Reels/Facebook; label AI Yes,
+   paid promotion No; ukur views 24/72 jam terpisah per bahasa/platform,
    evaluasi 10 video, satu perbaikan terukur per video
 
 ## Status

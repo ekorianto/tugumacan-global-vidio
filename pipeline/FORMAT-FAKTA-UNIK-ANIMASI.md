@@ -19,15 +19,18 @@ isi/visual TIDAK disalin.
 - Transkrip ±200 kata Indonesia; durasi narasi diperkirakan 70-90 detik
   (estimasi dari jumlah kata, durasi persis tidak terverifikasi).
 
-## Spesifikasi v2 (global Inggris)
+## Spesifikasi v2 (dua versi: Inggris + Indonesia)
 - Durasi target: 60-90 detik. Naskah Inggris 150-210 kata
   (±2,5 kata/detik narasi). Di bawah 60 dtk = terlalu pendek untuk proses;
   di atas 90 dtk risiko retention Shorts turun.
 - Satu topik = satu proses bertahap yang bisa divisualkan langkah demi
   langkah (teknik, hewan, alam, tubuh, luar angkasa). Topik fakta tunggal
   tanpa proses tetap boleh, tapi bukan prioritas v2.
-- Bahasa Inggris, audiens luar negeri. Judul: pertanyaan paradoks atau
-  [subjek]+[kemustahilan]+"?!" (±30-55 karakter terbaca).
+- Dua versi dari visual yang sama (keputusan eko 30 Des 2026 19:47 WIB):
+  versi Inggris untuk audiens luar negeri, versi Indonesia untuk audiens
+  lokal. Judul tiap versi: pertanyaan paradoks atau
+  [subjek]+[kemustahilan]+"?!" (±30-55 karakter terbaca), ditulis dalam
+  bahasa versi itu. Detail di bagian "Dua versi" di bawah.
 
 ## Struktur naskah baku per segmen
 | Segmen | Timing | Isi | Kata |
@@ -75,14 +78,59 @@ identik di semua video — lihat aturan variasi).
   dan bawah untuk UI platform.
 - Hook card besar 0-3 dtk: pertanyaan paradoks versi pendek, terbaca tanpa
   suara, tidak menutupi subjek.
-- Subtitle Inggris bergerak 1-3 kata/grup, sinkron kata, warna kontras,
+- Subtitle bergerak sesuai bahasa versi (Inggris/Indonesia) 1-3 kata/grup, sinkron kata, warna kontras,
   tidak menutupi aksi utama.
 - Musik latar sangat rendah + whoosh/impact pelan di transisi langkah dan
   payoff; narasi dominan. Loudness akhir -14 LUFS, true peak ≤ -1,2 dB.
-- Narasi satu suara kontinu (TTS Inggris), jeda antar kalimat pendek,
+- Narasi satu suara kontinu per versi (TTS Inggris untuk -en,
+  TTS Indonesia hangat-ceria untuk -id), jeda antar kalimat pendek,
   tidak ada senyap >0,8 dtk, kalimat terakhir tuntas.
 - Upload: label AI = Yes, paid promotion = No (konten orisinal non-brand).
 - Preview ringan 720p untuk penilaian eko; master 1080x1920 untuk upload.
+
+## Dua versi dari visual yang sama (keputusan eko 30 Des 2026 19:47 WIB)
+Satu topik v2 diproduksi sekali, dirender dua versi. BUKAN satu video
+subtitle campur dua bahasa.
+
+- Satu set visual: klip animasi proses per langkah dibuat sekali dan dipakai
+  bersama kedua versi. Yang berbeda hanya narasi, subtitle, hook card,
+  judul/caption/hashtag.
+- Versi Inggris (-en): naskah asli Inggris 150-210 kata, narasi + subtitle
+  + hook card Inggris. Destinasi: YouTube Shorts global (@tugumacanid),
+  target audiens luar negeri/RPM. Label AI Yes, paid promotion No.
+- Versi Indonesia (-id): terjemahan naskah yang sama ke Indonesia natural
+  (bukan kata-per-kata kaku; hook paradoks dan payoff dipertahankan,
+  istilah teknis diberi padanan yang mudah dipahami), narasi + subtitle +
+  hook card Indonesia. Destinasi: TikTok + Reels + Facebook Page etalase
+  (@tugumacan.id), target audiens lokal. Label AI Yes, paid promotion No.
+  Versi -id tidak diupload ke Shorts supaya sinyal audiens channel global
+  tidak tercampur; versi -en tidak diupload ke etalase lokal.
+- Penamaan file dalam folder kerja topik:
+  `<slug>-en.mp4` + `<slug>-en-preview.mp4`, `<slug>-id.mp4` +
+  `<slug>-id-preview.mp4`, `script-en.txt`, `script-id.txt`,
+  `subs-en.ass`, `subs-id.ass`, `voice-en.wav`, `voice-id.wav`,
+  visual bersama di `visual/` (satu set, tidak diduplikasi).
+- Judul/caption/hashtag per bahasa ditulis terpisah di LAPORAN.md:
+  -en judul pertanyaan paradoks Inggris + hashtag Inggris
+  (#facts #howitworks #science sesuai topik); -id judul pertanyaan
+  paradoks Indonesia + hashtag Indonesia (#faktaunik #tahukahkamu
+  sesuai topik) + CTA follow etalase. Jangan campur hashtag dua bahasa
+  dalam satu caption.
+- Durasi kedua versi sama-sama 60-90 detik; terjemahan disesuaikan supaya
+  timing per segmen tetap sejajar dengan visual yang sama (langkah proses
+  yang sama muncul di detik yang sama di kedua versi, toleransi ±2 dtk
+  per segmen; bila narasi Indonesia lebih panjang, padatkan kalimatnya,
+  jangan geser visual).
+- QC dua versi: checklist QC di bawah dijalankan untuk -en DAN -id
+  terpisah (subtitle sinkron, hook card bahasa benar, audio penuh,
+  -14 LUFS tiap versi). Preview 720p kedua versi dikirim untuk
+  persetujuan eko; upload kedua versi menunggu "siap upload".
+- Ukur terpisah: views 24/72 jam dicatat per bahasa dan per platform
+  (-en Shorts sendiri; -id TikTok/Reels/Facebook sendiri), tidak
+  digabung jadi satu angka. Evaluasi 10 video menilai -en untuk
+  keputusan channel global dan -id untuk kekuatan etalase lokal.
+- Biaya tambahan versi kedua hanya TTS + subtitle + render; visual
+  (bagian termahal/kuota generate) tidak dibuat ulang.
 
 ## Aturan orisinalitas (pelajaran Saiful Hidayat, 30 Des 2026)
 - Naskah orisinal dari fakta terverifikasi; jangan salin transkrip, urutan
@@ -109,7 +157,15 @@ identik di semua video — lihat aturan variasi).
       tidak ada senyap >0,8 dtk, musik di bawah narasi
 - [ ] Frame QC awal/tengah/tiap transisi langkah/akhir diperiksa
 - [ ] Penutup loop ke frame awal + CTA follow terbaca
-- [ ] Preview 720p siap; LAPORAN.md berisi judul/caption/hashtag/QC
+- [ ] Dua versi render dari visual yang sama: -en dan -id, penamaan file
+      sesuai aturan, tidak ada subtitle campur dua bahasa
+- [ ] Naskah -id terjemahan natural naskah -en, timing segmen sejajar
+      visual (±2 dtk), durasi kedua versi 60-90 dtk
+- [ ] Judul/caption/hashtag per bahasa terpisah di LAPORAN.md;
+      destinasi benar (-en Shorts, -id TikTok/Reels/Facebook)
+- [ ] QC audio+subtitle+hook card lolos di kedua versi terpisah
+- [ ] Preview 720p kedua versi siap; LAPORAN.md berisi
+      judul/caption/hashtag/QC per versi
 - [ ] Belum upload sebelum eko bilang siap upload
 
 ## Relasi dengan format lama
