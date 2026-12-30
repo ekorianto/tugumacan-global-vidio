@@ -2,15 +2,17 @@
 
 Pipeline konten video global (audiens luar negeri) untuk Tugu Macan:
 fakta unik animasi dua bahasa — proses bertahap yang divisualkan
-animasi bergerak, format v2 60-90 detik, dirender 2 versi dari visual
+animasi bergerak, format v3 3D miniatur ±90-100 detik, dirender 2 versi dari visual
 yang sama: Inggris untuk Shorts global, Indonesia untuk etalase lokal.
 
 ## Standar format (mulai 31 Des 2026)
-**Format v2 "Fakta Unik Animasi"** — arahan eko 30 Des 2026 mengikuti
+**Format v3 "Fakta Unik Animasi 3D Miniatur"** — arahan eko 30 Des 2026 mengikuti
 referensi Animasi Word (format/naskah/durasi disamakan, isi tidak disalin):
-hook paradoks 0-3 dtk → masalah → 5-8 langkah proses, tiap langkah satu
-visual animasi bergerak → payoff tersembunyi → penutup refleksi + loop +
-CTA. Naskah Inggris 150-210 kata, durasi 60-90 detik.
+hasil akhir sebagai hook → masalah → tahap proses 7-9 dtk per adegan
+animasi 3D miniatur (kamera orbit/dolly/tilt, cross-section, pastel
+golden hour, subtitle putih-cyan 1-4 kata di 78-82%, label cyan dekat
+objek, hard cut) → payoff tersembunyi → penutup bookend hasil akhir +
+CTA. Durasi ±90-100 detik samakan referensi.
 
 **Dua versi (keputusan eko 30 Des 2026 19:47 WIB):** satu set visual
 animasi, dua render — `-en` narasi+subtitle Inggris untuk YouTube
@@ -21,7 +23,7 @@ terpisah per bahasa/platform.
 Spesifikasi lengkap: `pipeline/FORMAT-FAKTA-UNIK-ANIMASI.md`
 Contoh naskah: `pipeline/CONTOH-NASKAH-V2.md`
 
-Format lama v3 cinematic 30-38 detik (mantis shrimp, immortal jellyfish)
+Format lama cinematic 30-38 detik (mantis shrimp, immortal jellyfish)
 = baseline evaluasi 10 video global pertama, bukan lagi standar produksi.
 
 ## Kenapa niche ini
@@ -34,14 +36,14 @@ Cadangan: geografi/peta, horor.
 
 ## Alur pipeline (script-flow)
 1. Riset topik proses — fakta REAL dari sumber tepercaya, sumber dicatat
-2. Naskah Inggris orisinal format v2 — hook paradoks, langkah berurutan,
-   payoff tersembunyi, penutup loop (150-210 kata); terjemahan Indonesia
+2. Naskah Inggris orisinal format v3 — hook hasil akhir, langkah berurutan,
+   payoff tersembunyi, penutup bookend (±260-320 kata); terjemahan Indonesia
    natural dari naskah yang sama
 3. Voiceover satu suara kontinu per versi (-en Inggris, -id Indonesia),
    -14 LUFS tiap versi
-4. Visual animasi proses bergerak per langkah (generate AI / lisensi),
-   satu gaya konsisten, bukan foto zoom
-5. Subtitle bergerak sinkron kata + hook card 0-3 dtk, per bahasa
+4. Visual animasi 3D miniatur per tahap (generate AI / render lokal
+   3D-look), satu gaya konsisten, bukan 2D datar/foto zoom
+5. Subtitle putih-cyan 1-4 kata di 78-82% + label cyan dekat objek, per bahasa
 6. Render 1080x1920 dua versi `<slug>-en.mp4` + `<slug>-id.mp4` dari
    visual yang sama (Remotion/ffmpeg), preview ringan 720p per versi
 7. QC penuh kedua versi terpisah: audio + visual seluruh durasi,
@@ -55,7 +57,8 @@ Cadangan: geografi/peta, horor.
 - Video global ke-1: mantis shrimp cinematic v3 (live Shorts 30 Des 2026)
 - Video global ke-2: immortal jellyfish v1 (live Shorts 30 Des 2026)
 - Pilot lama tidak diupload: gurita 3 jantung, axolotl (foto zoom, ditolak)
-- Format v2 ditetapkan 30 Des 2026 malam; produksi v2 pertama menunggu
+- Format v3 3D miniatur ditetapkan 30 Des 2026 malam (upgrade visual
+  dari v2 atas penilaian eko); produksi v3 pertama menunggu
   persetujuan eko.
 - Bahan referensi: Vidoza (MIT) di-clone lokal sebagai bahan belajar
   pipeline Remotion + Edge TTS; bukan bagian repo ini.

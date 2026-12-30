@@ -1,11 +1,38 @@
-# Format v2 — Fakta Unik Animasi (standar global mulai 31 Des 2026)
+# Format v3 — Fakta Unik Animasi 3D Miniatur (standar global mulai 31 Des 2026)
 
 Arahan eko 30 Des 2026 19:43 WIB: amati, terapkan, modifikasi referensi
 Animasi Word (cofferdam/jembatan di tengah laut,
 facebook.com/reel/1694642102153664) — format, naskah, dan durasi disamakan,
 isi/visual TIDAK disalin.
 
-## Yang diamati dari referensi
+## Upgrade visual v3 (pengamatan frame referensi, arahan eko 30 Des 2026 21:01 WIB)
+Eko: visual masih kurang, amati-terapkan-modifikasi dari video referensi,
+upgrade repo supaya hasil video sama dengan referensi. Pengamatan langsung
+frame referensi Animasi Word (durasi ±100 detik, vertikal 9:16, ditandai
+Konten AI):
+- Animasi 3D semi-realistis gaya render/miniatur diorama bersih: low-poly
+  halus tepi membulat, permukaan mulus, tekstur disederhanakan, figur kecil
+  tanpa wajah untuk skala. Bukan 2D datar, bukan fotorealistik.
+- Kamera hampir selalu bergerak perlahan: orbit, dolly in/out, tilt. Sudut
+  berganti: aerial miring 30-45°, tampak samping cross-section dengan
+  medium transparan/terpotong sehingga di atas dan di bawah permukaan
+  terlihat sekaligus, close-up dari dalam/atas, low angle saat pengangkatan.
+  Objek utama besar di tengah, latar sederhana.
+- Dibuka hasil akhir sebagai hook, kamera bergerak masuk ke proses, tiap
+  tahap konstruksi satu adegan kronologis, elemen dibangun animatif di
+  dalam adegan (muncul/naik/turun/menyebar), ditutup kembali ke shot hasil
+  akhir mirip pembuka (loop/bookend).
+- Satu tahap visual besar tiap ±7-9 detik, subtitle berganti tiap 1-2 detik,
+  tanpa jeda diam.
+- Warna pastel hangat golden hour, cahaya soft diffuse, bayangan halus,
+  sedikit haze/vignette, kontras lembut.
+- Subtitle besar di ±78-82% tinggi frame, sans-serif tebal condensed, putih
+  outline hitam tebal, rata tengah, 1-4 kata, kata kunci cyan/toska terang.
+  Label penjelas kecil cyan outline hitam dekat objek, sesekali panah cyan
+  animatif. Tanpa judul besar/lower-third/panel teks.
+- Transisi hard cut antar tahap, di dalam adegan kamera+objek terus bergerak.
+
+## Yang diamati dari referensi (naskah)
 - Hook paradoks/pertanyaan mustahil di detik awal: bagaimana manusia bisa
   membangun fondasi di tengah laut padahal berdiri di atas air saja tidak bisa.
 - Lalu proses bertahap langkah demi langkah, tiap langkah visual animasi
@@ -19,13 +46,13 @@ isi/visual TIDAK disalin.
 - Transkrip ±200 kata Indonesia; durasi narasi diperkirakan 70-90 detik
   (estimasi dari jumlah kata, durasi persis tidak terverifikasi).
 
-## Spesifikasi v2 (dua versi: Inggris + Indonesia)
-- Durasi target: 60-90 detik. Naskah Inggris 150-210 kata
-  (±2,5 kata/detik narasi). Di bawah 60 dtk = terlalu pendek untuk proses;
-  di atas 90 dtk risiko retention Shorts turun.
+## Spesifikasi v3 (dua versi: Inggris + Indonesia)
+- Durasi target: ±90-100 detik, samakan referensi (±100 dtk). Naskah
+  Inggris ±260-320 kata, Indonesia ±190-230 kata (kecepatan TTS beda);
+  yang baku durasi akhir kedua versi 90-100 dtk dan timing segmen sejajar.
 - Satu topik = satu proses bertahap yang bisa divisualkan langkah demi
   langkah (teknik, hewan, alam, tubuh, luar angkasa). Topik fakta tunggal
-  tanpa proses tetap boleh, tapi bukan prioritas v2.
+  tanpa proses tetap boleh, tapi bukan prioritas v3.
 - Dua versi dari visual yang sama (keputusan eko 30 Des 2026 19:47 WIB):
   versi Inggris untuk audiens luar negeri, versi Indonesia untuk audiens
   lokal. Judul tiap versi: pertanyaan paradoks atau
@@ -35,13 +62,13 @@ isi/visual TIDAK disalin.
 ## Struktur naskah baku per segmen
 | Segmen | Timing | Isi | Kata |
 |---|---|---|---|
-| 1. Hook paradoks | 0-3 dtk | Pertanyaan mustahil / kontradiksi, visual payoff proses sudah bergerak di frame pertama | 8-14 |
-| 2. Masalahnya | 3-10 dtk | Kenapa ini seharusnya tidak bisa terjadi; taruhan/konteks singkat | 15-25 |
-| 3. Langkah 1-2 | 10-30 dtk | Dua langkah awal proses, satu visual animasi bergerak per langkah | 30-45 |
-| 4. Langkah 3-5 | 30-55 dtk | Langkah inti, tiap langkah visual berubah, kamera bergerak mengikuti aksi | 40-55 |
-| 5. Langkah 6-8 | 55-75 dtk | Langkah akhir menuju hasil jadi; total langkah proses 5-8 | 30-45 |
-| 6. Payoff tersembunyi | 75-85 dtk | Fakta paling menakjubkan yang tidak terlihat dari luar | 15-25 |
-| 7. Penutup | 85-90 dtk | Refleksi mengikat ke hook + loop ke frame awal + CTA follow singkat | 10-18 |
+| 1. Hook hasil akhir | 0-8 dtk | Shot hasil jadi besar di tengah (bookend), pertanyaan paradoks, kamera orbit/dolly masuk | 15-25 |
+| 2. Masalahnya | 8-16 dtk | Kenapa ini seharusnya tidak bisa terjadi; cross-section memperlihatkan konteks di atas/bawah permukaan | 20-30 |
+| 3. Langkah 1-3 | 16-40 dtk | Langkah awal, satu adegan tahap 7-9 dtk per langkah, elemen dibangun animatif | 60-80 |
+| 4. Langkah 4-6 | 40-64 dtk | Langkah inti, sudut kamera berganti (aerial/cross-section/close-up/low angle) | 60-80 |
+| 5. Langkah 7-8 | 64-80 dtk | Langkah akhir menuju hasil jadi; total tahap visual 10-12 adegan | 40-55 |
+| 6. Payoff tersembunyi | 80-90 dtk | Close-up fakta tersembunyi + label cyan dekat objek + panah cyan | 20-30 |
+| 7. Penutup bookend | 90-100 dtk | Kembali ke shot hasil akhir mirip pembuka, refleksi + CTA follow | 15-25 |
 
 Timing menyesuaikan jumlah langkah; yang baku urutannya, bukan detik persis.
 Tiap segmen ditulis sebagai 1-2 kalimat narasi utuh di script.txt, dipisah
@@ -78,39 +105,46 @@ Follow for one impossible process, every day.
 Kata penghubung langkah boleh divariasi (First/Then/Next/Finally jangan
 identik di semua video — lihat aturan variasi).
 
-## Spesifikasi visual
-- Animasi proses bergerak realistis/semi-realistis, SATU gaya konsisten
-  dalam satu video (cahaya, palet, tingkat detail sama antar segmen).
-- Tiap langkah = satu klip visual bergerak sendiri (generate AI / lisensi),
-  visual BERUBAH mengikuti langkah yang dinarasikan. Foto zoom/pan/slideshow
-  dilarang sebagai hasil akhir.
-- Kamera bergerak: push-in, orbit pelan, atau tracking mengikuti aksi;
-  frame pertama sudah menunjukkan aksi/payoff, bukan establishing shot diam.
-- Potongan antar langkah di titik aksi (match cut / whoosh pelan), bukan
-  slideshow diam.
-- Format 1080x1920, subjek utuh dalam frame, zona aman atas untuk hook card
-  dan bawah untuk UI platform.
-- Hook card besar 0-3 dtk: pertanyaan paradoks versi pendek, terbaca tanpa
-  suara, tidak menutupi subjek.
-- Subtitle bergerak sesuai bahasa versi (Inggris/Indonesia) 1-3 kata/grup, sinkron kata, warna kontras,
-  tidak menutupi aksi utama.
-- Musik latar sangat rendah + whoosh/impact pelan di transisi langkah dan
-  payoff; narasi dominan. Loudness akhir -14 LUFS, true peak ≤ -1,2 dB.
-- Narasi satu suara kontinu per versi (TTS Inggris untuk -en,
-  TTS Indonesia hangat-ceria untuk -id), jeda antar kalimat pendek,
-  tidak ada senyap >0,8 dtk, kalimat terakhir tuntas.
-- Upload: label AI = Yes, paid promotion = No (konten orisinal non-brand).
-- Preview ringan 720p untuk penilaian eko; master 1080x1920 untuk upload.
+## Spesifikasi visual v3 (3D miniatur, samakan referensi)
+- Animasi 3D semi-realistis gaya render/miniatur diorama bersih: bentuk
+  membulat low-poly halus, permukaan mulus shading gradien lembut, tekstur
+  disederhanakan, kedalaman + bayangan halus, figur kecil tanpa wajah untuk
+  skala bila relevan. Bukan 2D datar, bukan fotorealistik, bukan foto zoom.
+  Satu gaya konsisten dalam satu video.
+- Palet pastel hangat golden hour, cahaya soft diffuse, sedikit
+  haze/vignette, kontras lembut. Objek utama besar di tengah, latar sederhana.
+- Kamera hampir selalu bergerak perlahan: orbit, dolly in/out, tilt.
+  Sudut berganti antar tahap: aerial miring 30-45°, cross-section samping
+  (medium transparan/terpotong, di atas+di bawah permukaan terlihat
+  sekaligus), close-up dari dalam/atas, low angle saat pengangkatan.
+- Dibuka hasil akhir sebagai hook, masuk ke proses kronologis, tiap tahap
+  satu adegan 7-9 detik, elemen dibangun animatif di dalam adegan
+  (muncul/naik/turun/menyebar mengikuti narasi), ditutup shot hasil akhir
+  mirip pembuka (loop/bookend). Tanpa jeda diam.
+- Transisi hard cut antar tahap; di dalam adegan kamera+objek terus bergerak.
+  Whoosh/impact sangat pelan boleh, musik latar rendah, narasi dominan,
+  loudness akhir -14 LUFS, true peak ≤ -1,2 dB.
+- Subtitle besar di ±78-82% tinggi frame: sans-serif tebal condensed,
+  putih outline hitam tebal, rata tengah, 1-4 kata berganti tiap 1-2 detik,
+  kata kunci cyan/toska terang. Sinkron narasi, tidak tertutup UI platform.
+- Label penjelas kecil cyan outline hitam dekat objek (mis. "sticky
+  spiral"/"spiral lengket"), sesekali panah cyan animatif menunjuk elemen.
+  Tanpa judul besar/hook card/lower-third/panel teks — hook adalah shot
+  hasil akhir + subtitle paradoks.
+- Narasi satu suara kontinu per versi, jeda antar kalimat pendek, tidak
+  ada senyap >0,8 dtk, kalimat terakhir tuntas.
+- Format 1080x1920. Upload: label AI = Yes, paid promotion = No.
+  Preview ringan 720p untuk penilaian eko; master 1080x1920 untuk upload.
 
 ## Dua versi dari visual yang sama (keputusan eko 30 Des 2026 19:47 WIB)
-Satu topik v2 diproduksi sekali, dirender dua versi. BUKAN satu video
+Satu topik v3 diproduksi sekali, dirender dua versi. BUKAN satu video
 subtitle campur dua bahasa.
 
 - Satu set visual: klip animasi proses per langkah dibuat sekali dan dipakai
   bersama kedua versi. Yang berbeda hanya narasi, subtitle, hook card,
   judul/caption/hashtag.
-- Versi Inggris (-en): naskah asli Inggris 150-210 kata, narasi + subtitle
-  + hook card Inggris. Destinasi: YouTube Shorts global (@tugumacanid),
+- Versi Inggris (-en): naskah asli Inggris ±260-320 kata, narasi + subtitle
+  + label Inggris. Destinasi: YouTube Shorts global (@tugumacanid),
   target audiens luar negeri/RPM. Label AI Yes, paid promotion No.
 - Versi Indonesia (-id): terjemahan naskah yang sama ke Indonesia natural
   (bukan kata-per-kata kaku; hook paradoks dan payoff dipertahankan,
@@ -130,7 +164,7 @@ subtitle campur dua bahasa.
   paradoks Indonesia + hashtag Indonesia (#faktaunik #tahukahkamu
   sesuai topik) + CTA follow etalase. Jangan campur hashtag dua bahasa
   dalam satu caption.
-- Durasi kedua versi sama-sama 60-90 detik; terjemahan disesuaikan supaya
+- Durasi kedua versi sama-sama ±90-100 detik; terjemahan disesuaikan supaya
   timing per segmen tetap sejajar dengan visual yang sama (langkah proses
   yang sama muncul di detik yang sama di kedua versi, toleransi ±2 dtk
   per segmen; bila narasi Indonesia lebih panjang, padatkan kalimatnya,
@@ -160,21 +194,21 @@ subtitle campur dua bahasa.
 - Fakta wajib terverifikasi sumber tepercaya, sumber dicatat di sources.md;
   klaim viral yang tidak didukung sumber dibuang.
 
-## Checklist QC v2 (sebelum minta persetujuan eko)
-- [ ] Naskah 150-210 kata, struktur 7 segmen lengkap, langkah proses 5-8
+## Checklist QC v3 (sebelum minta persetujuan eko)
+- [ ] Naskah EN ±260-320 / ID ±190-230 kata, durasi 90-100 dtk, 10-12 tahap
 - [ ] Setiap klaim fakta ada sumbernya di sources.md
-- [ ] Tiap langkah visualnya bergerak dan berubah sesuai narasi (bukan foto zoom)
+- [ ] Visual 3D miniatur: bentuk membulat, shading lembut, pastel golden hour, bukan 2D datar/foto zoom
 - [ ] Gaya visual konsisten satu video; tidak ada watermark/teks asing
-- [ ] Hook paradoks terbaca 0-3 dtk, hook card utuh dalam frame
-- [ ] Subtitle sinkron kata sepanjang durasi, tidak menutupi aksi
+- [ ] Frame pertama hasil akhir (bookend), kamera bergerak, penutup shot yang sama
+- [ ] Subtitle putih-cyan 1-4 kata di 78-82% frame, sinkron, tidak tertutup UI; label cyan dekat objek
 - [ ] Audio dicek penuh termasuk detik terakhir: -14 LUFS, narasi tuntas,
       tidak ada senyap >0,8 dtk, musik di bawah narasi
-- [ ] Frame QC awal/tengah/tiap transisi langkah/akhir diperiksa
+- [ ] Frame QC awal/tengah/tiap tahap/akhir diperiksa; hard cut antar tahap, tahap 7-9 dtk
 - [ ] Penutup loop ke frame awal + CTA follow terbaca
 - [ ] Dua versi render dari visual yang sama: -en dan -id, penamaan file
       sesuai aturan, tidak ada subtitle campur dua bahasa
 - [ ] Naskah -id terjemahan natural naskah -en, timing segmen sejajar
-      visual (±2 dtk), durasi kedua versi 60-90 dtk
+      visual (±2 dtk), durasi kedua versi 90-100 dtk
 - [ ] Judul/caption/hashtag per bahasa terpisah di LAPORAN.md;
       destinasi benar (-en Shorts, -id TikTok/Reels/Facebook)
 - [ ] QC audio+subtitle+hook card lolos di kedua versi terpisah
@@ -183,7 +217,8 @@ subtitle campur dua bahasa.
 - [ ] Belum upload sebelum eko bilang siap upload
 
 ## Relasi dengan format lama
-Format v3 cinematic 30-38 detik (mantis shrimp 29 Des, immortal jellyfish
-30 Des) = baseline evaluasi video global ke-1 & ke-2, bukan lagi standar
-produksi. Mulai produksi berikutnya standar = v2 ini. Hasil 24/72 jam v3
-tetap dicatat di tabel evaluasi 10 video.
+Format cinematic 30-38 detik (mantis shrimp 29 Des, immortal jellyfish
+30 Des) = baseline evaluasi video global ke-1 & ke-2. Format v2/v2.1
+(60-90 dtk, animasi 2D lokal, contoh laba-laba) digantikan v3 ini atas
+penilaian eko 30 Des 2026 21:01 WIB (visual masih kurang dari referensi).
+Mulai produksi berikutnya standar = v3 3D miniatur ini.

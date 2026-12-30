@@ -1,14 +1,14 @@
 # Pipeline Script-Flow
 
-Standar produksi: **Format v2 Fakta Unik Animasi** (60-90 detik) —
+Standar produksi: **Format v3 Fakta Unik Animasi 3D Miniatur** (±90-100 detik) —
 spesifikasi lengkap di `FORMAT-FAKTA-UNIK-ANIMASI.md`, contoh naskah di
-`CONTOH-NASKAH-V2.md`. Format v3 cinematic 30-38 detik adalah format
+`CONTOH-NASKAH-V2.md`. Format cinematic 30-38 detik adalah format
 lama/baseline evaluasi (mantis shrimp + immortal jellyfish), bukan standar
 produksi berikutnya.
 
 Setiap video = satu folder kerja, dirender DUA VERSI dari visual yang
 sama (keputusan eko 30 Des 2026 19:47 WIB; bukan subtitle campur):
-- script-en.txt (naskah Inggris orisinal per segmen, 150-210 kata)
+- script-en.txt (naskah Inggris orisinal per segmen, ±260-320 kata)
 - script-id.txt (terjemahan Indonesia natural dari naskah yang sama)
 - sources.md (tautan sumber fakta + lisensi visual per aset)
 - prompts.md (prompt visual animasi per langkah proses)
@@ -18,12 +18,15 @@ sama (keputusan eko 30 Des 2026 19:47 WIB; bukan subtitle campur):
   (TikTok/Reels/Facebook etalase)
 - LAPORAN.md (judul, caption, hashtag, hasil QC per versi)
 
-Standar v2 ringkas: hook paradoks/pertanyaan mustahil 0-3 detik + hook
-card besar, masalah 3-10 detik, 5-8 langkah proses berurutan masing-masing
-satu visual animasi bergerak realistis/semi-realistis satu gaya konsisten
-(kamera bergerak, bukan foto zoom), payoff tersembunyi, penutup refleksi
-mengikat ke hook + loop + CTA follow. Judul pertanyaan paradoks atau
-[subjek]+[kemustahilan]+"?!", subtitle 1-3 kata/grup sinkron kata, musik
+Standar v3 ringkas: dibuka hasil akhir sebagai hook, masalah, tahap
+proses 7-9 detik per adegan animasi 3D semi-realistis miniatur diorama
+(bentuk membulat, shading lembut, pastel golden hour, kamera
+orbit/dolly/tilt, sudut aerial/cross-section/close-up/low angle berganti,
+elemen dibangun animatif, hard cut antar tahap, bukan 2D datar/foto
+zoom), payoff tersembunyi close-up, penutup bookend shot hasil akhir
+mirip pembuka + CTA follow. Judul pertanyaan paradoks atau
+[subjek]+[kemustahilan]+"?!", subtitle putih-cyan 1-4 kata di 78-82%
+frame + label cyan kecil dekat objek/panah cyan, musik
 latar rendah di bawah narasi, audio -14 LUFS, label AI Yes, paid
 promotion No, preview 720p per versi untuk persetujuan eko, QC frame
 awal/tengah/tiap transisi langkah/akhir + cek audio penuh di kedua
