@@ -32,6 +32,28 @@ Konten AI):
   animatif. Tanpa judul besar/lower-third/panel teks.
 - Transisi hard cut antar tahap, di dalam adegan kamera+objek terus bergerak.
 
+## Referensi kedua: 3D skematis + angka ekstrem (Satu Menit Jadi Tau, 30 Des 2026 21:53 WIB)
+Eko mengirim referensi tambahan: Facebook reel Satu Menit Jadi Tau soal
+ban truk tambang 4 meter 5 ton (facebook.com/reel/29375891515426050).
+Captionnya sendiri menyebut visual ilustrasi 3D skematis + narasi suara AI
+— menguatkan standar v3: visual 3D skematis/miniatur + narasi AI adalah
+format yang diterima audiens, label AI menyala. Pola naskahnya dicatat
+sebagai contoh pola (teks/topiknya TIDAK disalin):
+- Hook paradoks prosedural: mau diganti tapi anginnya dibuang dulu, kenapa?
+- Angka ekstrem berurutan sebagai tangga ketegangan: beban 100 ton,
+  tekanan 3x ban mobil, berat 5 ton setara 4 mobil. Tiap angka dibandingkan
+  benda yang dikenal penonton (setara sekian mobil), bukan angka telanjang.
+- Masalah berantai: roda dobel dua-duanya dikempesin, yang rusak ternyata
+  ban dalam — tiap jawaban membuka masalah berikutnya.
+- Pertanyaan open-loop eksplisit: "terus gimana ban sekaku itu lepas?
+  dicongkel? enggak" — tebakan penonton disebut lalu dipatahkan.
+- Payoff = urutan prosedur sebenarnya, langkah demi langkah.
+- Penutup pertanyaan ke penonton (komentar), selain CTA follow.
+Terapkan: topik proses alat berat/industri masuk prioritas bank topik;
+naskah v3 memakai tangga angka ekstrem terbandingkan + masalah berantai +
+tebakan penonton dipatahkan + penutup pertanyaan, di atas open-loop
+berantai v2.1. Angka wajib terverifikasi sumber, bukan dari referensi.
+
 ## Yang diamati dari referensi (naskah)
 - Hook paradoks/pertanyaan mustahil di detik awal: bagaimana manusia bisa
   membangun fondasi di tengah laut padahal berdiri di atas air saja tidak bisa.
