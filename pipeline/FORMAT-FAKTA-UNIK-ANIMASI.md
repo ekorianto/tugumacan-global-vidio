@@ -47,6 +47,20 @@ Timing menyesuaikan jumlah langkah; yang baku urutannya, bukan detik persis.
 Tiap segmen ditulis sebagai 1-2 kalimat narasi utuh di script.txt, dipisah
 baris kosong, supaya timing subtitle per kalimat mudah diukur.
 
+### Pola naskah open-loop berantai (v2.1, arahan eko 30 Des 2026 20:08 WIB)
+Kekuatan naskah referensi yang membuat penonton tidak bosan sampai selesai
+diterapkan sebagai pola baku, tanpa menyalin teks/topiknya:
+- Tiap langkah dibuka pertanyaan/ketegangan kecil ("So where does she
+  start?", "But one line is not a trap.", "But a wheel alone catches
+  nothing, right?") yang dijawab langkah berikutnya — open loop berantai,
+  selalu ada satu pertanyaan terbuka.
+- Kalimat pendek bervariasi panjangnya, kata penghubung sebab-akibat
+  (so/because/but wait/then) menggerakkan proses, bukan daftar datar.
+- Satu fakta mengejutkan di tengah (mis. spiral pertama ternyata perancah
+  yang dibuang) sebagai pattern interrupt sebelum payoff.
+- Payoff tersembunyi dibuka pertanyaan ("Why doesn't she trap herself?")
+  lalu dijawab, penutup refleksi mengikat kembali ke hook + loop + CTA.
+
 ## Template naskah
 ```
 [HOOK 0-3d] How can <subjek> <melakukan hal mustahil>, when <kontradiksi>?
