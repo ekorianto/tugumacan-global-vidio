@@ -303,3 +303,20 @@ Format cinematic 30-38 detik (mantis shrimp 29 Des, immortal jellyfish
 (60-90 dtk, animasi 2D lokal, contoh laba-laba) digantikan v3 ini atas
 penilaian eko 30 Des 2026 21:01 WIB (visual masih kurang dari referensi).
 Mulai produksi berikutnya standar = v3 3D miniatur ini.
+
+## Overlay hook + detail part (diterapkan excavator v2, 31 Des 2026)
+
+Dari pengamatan referensi Satu Menit Jadi Tau (pola dimodifikasi, bukan
+disalin), elemen yang belum ada di v6 ditambah sebagai overlay saat rakit,
+tanpa render ulang visual:
+- Hook teks besar 0-3,2 detik: paradoks + angka ekstrem dua baris kotak
+  hitam, baris kedua kuning, utuh dalam frame (cek frame hook).
+- Label komponen kotak hitam teks kuning dekat part yang dijelaskan,
+  menggantikan label cyan kecil; langkah prosedur bernomor 1-5.
+- Panah aliran bergerak (OLI >>> / OIL >>>) pada segmen aliran.
+- Angka/formula pembanding di label (mis. P=F/A), hanya angka terverifikasi.
+- Pertanyaan penutup besar 5 detik terakhir.
+Contoh: excavator-hydraulic-id/en-v2.mp4. Visual referensi dinilai 3D
+skematis low-poly konsisten (ilustrasi 3D + narasi AI menurut caption
+mereka sendiri), sekeluarga dengan Blender/AI 3D kita; keunggulan mereka
+di hook, label kotak hitam, nomor langkah, dan aliran berwarna.
