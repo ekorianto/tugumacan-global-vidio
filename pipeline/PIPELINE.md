@@ -39,6 +39,15 @@ jangan salin transkrip/urutan visual/klip kreator lain, variasi hook/gaya/
 ritme antarvideo (jangan template identik), evaluasi 10 video pertama
 dengan views 24/72 jam dan satu perbaikan terukur per video.
 
+Generate visual: ikuti routing di `GENERATE-VIDEO-GRATIS.md` (riset
+31 Des 2026) — Google Flow dulu ±5 klip/hari untuk segmen kunci,
+Google Vids hanya bila kuota live terbukti ada (personal eko 0 detik
+31 Des 2026), Dreamina/PixVerse cadangan dengan persetujuan eko soal
+watermark. Style anchor pastel 3D miniatur seragam verbatim di awal
+tiap prompt segmen, kamera dikunci ke part yang dinarasikan, gerakan
+part disebut eksplisit. Verifikasi kuota live sebelum menjanjikan
+batch; jangan ternak akun/proxy untuk mengakali kuota.
+
 Pengembangan harian: 1 topik proses baru/hari dari bank topik (2 versi
 -en/-id dari visual yang sama), ukur 24/72 jam per bahasa/platform, kunci pola yang rutin tembus, keputusan channel global
 terpisah setelah video ke-10 bila penonton luar negeri terbukti.

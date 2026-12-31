@@ -22,6 +22,10 @@ campur. Judul/caption/hashtag, QC, dan pengukuran views 24/72 jam
 terpisah per bahasa/platform.
 Spesifikasi lengkap: `pipeline/FORMAT-FAKTA-UNIK-ANIMASI.md`
 Contoh naskah: `pipeline/CONTOH-NASKAH-V2.md`
+Generate visual gratis (riset 31 Des 2026): `pipeline/GENERATE-VIDEO-GRATIS.md`
+— routing harian Flow dulu (±5 klip/hari), Vids bila kuota live ada,
+Dreamina cadangan; style anchor pastel miniatur seragam; verifikasi
+kuota live sebelum janji batch, jangan ternak akun/proxy.
 
 Format lama cinematic 30-38 detik (mantis shrimp, immortal jellyfish)
 = baseline evaluasi 10 video global pertama, bukan lagi standar produksi.
