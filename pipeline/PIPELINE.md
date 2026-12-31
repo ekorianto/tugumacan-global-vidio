@@ -50,7 +50,10 @@ Generate visual: ikuti routing di `GENERATE-VIDEO-GRATIS.md` (riset
 31 Des 2026) — Google Flow dulu ±5 klip/hari untuk segmen kunci,
 Google Vids hanya bila kuota live terbukti ada (personal eko 0 detik
 31 Des 2026), Dreamina/PixVerse cadangan dengan persetujuan eko soal
-watermark. Style anchor pastel 3D miniatur seragam verbatim di awal
+watermark. Blender jalur resmi pelengkap/cadangan kuota (keputusan
+eko 31 Des 2026, pilot peredam dinilai bagus, render malam ±94
+menit per 60 detik boleh): script Python per part mekanis, gaya
+pastel v6, detail di `GENERATE-VIDEO-GRATIS.md`. Style anchor pastel 3D miniatur seragam verbatim di awal
 tiap prompt segmen, kamera dikunci ke part yang dinarasikan, gerakan
 part disebut eksplisit. Verifikasi kuota live sebelum menjanjikan
 batch; jangan ternak akun/proxy untuk mengakali kuota.

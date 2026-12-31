@@ -74,6 +74,25 @@ gerakan part yang dijelaskan detail):
   seragam, tidak ada teks aneh. Segmen yang gayanya melenceng
   digenerate ulang, bukan dipaksakan.
 
+## Blender — jalur resmi pelengkap/cadangan kuota (keputusan eko 31 Des 2026)
+
+Pilot peredam Taipei 101 (31 Des 2026, `pipeline/blender/`) dinilai
+eko bagus dan waktu rendernya tidak masalah baginya ("Nggk delay
+juga", 11:51 WIB). Blender resmi jadi jalur pelengkap dan cadangan
+saat kuota generate AI habis:
+
+- Gratis penuh, tanpa kuota/watermark; animasi dibuat otomatis dari
+  script Python headless, satu script per part yang dinarasikan,
+  kamera dikunci ke part itu, gaya pastel miniatur standar v6.
+- Render CPU terukur: 5 detik 720x1280 = 7m54d; estimasi 60 detik
+  ±94 menit, 88 detik ±2,3 jam. Render dijadwalkan malam hari
+  supaya tidak mengganggu produksi pagi; durasi render bukan
+  penghalang menurut eko.
+- Paling cocok part mekanis presisi (peredam, crane, katup, roda
+  gigi); interior/detail organik tetap lebih kuat generate AI.
+  Routing: Flow/Vids untuk segmen kunci, Blender mengisi segmen
+  mekanis dan menggantikan segmen saat kuota habis.
+
 ## Aturan keras
 
 - **Jangan ternak akun / proxy / VPN untuk mengakali kuota.**
