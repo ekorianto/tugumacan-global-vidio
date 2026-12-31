@@ -1,7 +1,14 @@
 # Pipeline Script-Flow
 
-Standar produksi: **Format v3 Fakta Unik Animasi 3D Miniatur** (±90-100 detik) —
-spesifikasi lengkap di `FORMAT-FAKTA-UNIK-ANIMASI.md`, contoh naskah di
+Standar produksi TERKUNCI: **Taipei 101 v6** (keputusan eko 31 Des
+2026 10:50 WIB, contoh EN/ID ±88 detik) — naskah problem-then-solved,
+suara Edge TTS neural jeda koma/titik, visual AI 3D per part kamera
+mengikuti penjelasan, style anchor pastel miniatur seragam, dua
+versi EN Shorts / ID TikTok-Reels-Facebook, label ILUSTRASI 3D +
+label komponen cyan, subtitle kata berjalan. Produksi harian
+dirancang 5 segmen kunci muat Flow gratis. Spesifikasi terkunci
+lengkap di `FORMAT-FAKTA-UNIK-ANIMASI.md` bagian "STANDAR
+TERKUNCI", contoh naskah di
 `CONTOH-NASKAH-V2.md`. Format cinematic 30-38 detik adalah format
 lama/baseline evaluasi (mantis shrimp + immortal jellyfish), bukan standar
 produksi berikutnya.
@@ -48,7 +55,7 @@ tiap prompt segmen, kamera dikunci ke part yang dinarasikan, gerakan
 part disebut eksplisit. Verifikasi kuota live sebelum menjanjikan
 batch; jangan ternak akun/proxy untuk mengakali kuota.
 
-Pengembangan harian: 1 topik proses baru/hari dari bank topik (2 versi
+Pengembangan harian: 1 topik proses baru/hari dari bank topik, dirancang 5 segmen kunci visual (2 versi
 -en/-id dari visual yang sama), ukur 24/72 jam per bahasa/platform, kunci pola yang rutin tembus, keputusan channel global
 terpisah setelah video ke-10 bila penonton luar negeri terbukti.
 Upload selalu menunggu persetujuan eko.

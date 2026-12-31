@@ -5,7 +5,19 @@ fakta unik animasi dua bahasa — proses bertahap yang divisualkan
 animasi bergerak, format v3 3D miniatur ±90-100 detik, dirender 2 versi dari visual
 yang sama: Inggris untuk Shorts global, Indonesia untuk etalase lokal.
 
-## Standar format (mulai 31 Des 2026)
+## Standar format TERKUNCI — Taipei 101 v6 (keputusan eko 31 Des 2026 10:50 WIB)
+Eko mengunci Taipei 101 v6 (EN/ID ±88 dtk) sebagai standar global:
+naskah problem-then-solved, suara Edge TTS neural dengan jeda
+koma/titik, visual AI 3D per part dengan kamera mengikuti penjelasan
+dan gerakan part detail, style anchor pastel miniatur seragam, dua
+versi EN Shorts / ID TikTok-Reels-Facebook dari visual sama, label
+ILUSTRASI 3D + label komponen cyan, subtitle kata berjalan.
+Produksi harian dirancang **5 segmen kunci** supaya muat kuota
+Google Flow gratis. Mengunci standar bukan persetujuan upload —
+upload Taipei/video berikutnya tetap menunggu persetujuan terpisah.
+Spesifikasi terkunci lengkap: `pipeline/FORMAT-FAKTA-UNIK-ANIMASI.md`
+bagian "STANDAR TERKUNCI".
+
 **Format v3 "Fakta Unik Animasi 3D Miniatur"** — arahan eko 30 Des 2026 mengikuti
 referensi Animasi Word (format/naskah/durasi disamakan, isi tidak disalin):
 hasil akhir sebagai hook → masalah → tahap proses 7-9 dtk per adegan
@@ -61,9 +73,10 @@ Cadangan: geografi/peta, horor.
 - Video global ke-1: mantis shrimp cinematic v3 (live Shorts 30 Des 2026)
 - Video global ke-2: immortal jellyfish v1 (live Shorts 30 Des 2026)
 - Pilot lama tidak diupload: gurita 3 jantung, axolotl (foto zoom, ditolak)
-- Format v3 3D miniatur ditetapkan 30 Des 2026 malam (upgrade visual
-  dari v2 atas penilaian eko); produksi v3 pertama menunggu
-  persetujuan eko.
+- Taipei 101 v6 dikunci eko 31 Des 2026 10:50 WIB sebagai standar
+  global (belum diupload; upload menunggu persetujuan terpisah).
+  Spider/tower-crane/septic-tank contoh sebelumnya tidak diupload
+  dan bukan standar.
 - Bahan referensi: Vidoza (MIT) di-clone lokal sebagai bahan belajar
   pipeline Remotion + Edge TTS; bukan bagian repo ini.
 

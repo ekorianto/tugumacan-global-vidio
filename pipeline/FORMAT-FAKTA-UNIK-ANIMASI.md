@@ -1,9 +1,68 @@
-# Format v3 — Fakta Unik Animasi 3D Miniatur (standar global mulai 31 Des 2026)
+# Format v3 — Fakta Unik Animasi 3D Miniatur (standar global TERKUNCI Taipei 101 v6, 31 Des 2026)
 
 Arahan eko 30 Des 2026 19:43 WIB: amati, terapkan, modifikasi referensi
 Animasi Word (cofferdam/jembatan di tengah laut,
 facebook.com/reel/1694642102153664) — format, naskah, dan durasi disamakan,
 isi/visual TIDAK disalin.
+
+## STANDAR TERKUNCI — Taipei 101 v6 (keputusan eko 31 Des 2026 10:50 WIB)
+
+Eko menilai Taipei 101 bola 660 ton v6 (EN 88,12 dtk / ID 88,00 dtk,
+1080x1920, -14 LUFS) sudah menjelaskan part sesuai yang dijelaskan,
+hampir 100%, lalu memerintahkan segmen yang gayanya beda diperbaiki
+dulu; setelah v6 gaya seragam jadi, eko memutuskan: **"Kunci v6"**.
+Standar produksi global terkunci mulai keputusan itu:
+
+1. **Naskah problem-then-solved**: hook paradoks/hasil akhir, masalah,
+   tiap langkah menyelesaikan satu lapis masalah sambil membuka masalah
+   berikutnya, tangga angka ekstrem terbandingkan benda dikenal,
+   tebakan penonton disebut lalu dipatahkan, payoff, penutup loop +
+   pertanyaan/CTA follow. Fakta terverifikasi sumber, naskah orisinal.
+2. **Suara Edge TTS neural** per bahasa (contoh terkunci Taipei:
+   EN `en-US-ChristopherNeural`, ID `id-ID-ArdiNeural`, rate -5%),
+   tanda baca koma/titik ditulis untuk telinga supaya jeda napas
+   terdengar realistis; generate per kalimat, jeda antar kalimat
+   ±0,32 dtk, narasi dominan, musik latar rendah, akhir -14 LUFS.
+   Suara robotik lokal (Piper) bukan standar.
+3. **Visual AI 3D per part**: satu segmen = satu part/langkah yang
+   sedang dinarasikan, kamera dikunci mengikuti penjelasan (zoom
+   masuk/orbit/dolly/tilt ke part itu, tidak diam), gerakan part
+   disebut dan terlihat detail (berayun, memompa, dilas, retak
+   bertahap). Bukan foto-zoom, bukan 2D datar, bukan render lokal
+   sederhana yang diklaim sekelas referensi.
+4. **Style anchor pastel miniatur seragam verbatim** di awal tiap
+   prompt segmen (lihat `GENERATE-VIDEO-GRATIS.md`): clean pastel 3D
+   schematic miniature diorama, soft diffuse golden-hour, teal +
+   warm pastel, low-poly membulat, figur kecil tanpa wajah untuk
+   skala, no text/watermark/subtitles, not photorealistic, not dark
+   cinematic. Segmen yang gayanya melenceng digenerate ulang.
+5. **Dua versi dari visual sama**: `-en` narasi/subtitle/label
+   Inggris untuk YouTube Shorts global; `-id` Indonesia natural
+   untuk TikTok/Reels/Facebook etalase. Tidak campur bahasa, tidak
+   silang destinasi, QC + ukur 24/72 jam terpisah per bahasa.
+6. **Label**: `ILUSTRASI 3D` / `3D ILLUSTRATION` kanan atas +
+   label komponen cyan dekat part per bahasa (mis. 660 TON,
+   8 PEREDAM HIDROLIK / 8 HYDRAULIC DAMPERS); subtitle kata berjalan
+   putih outline hitam di ±78-82% frame, kata berjalan kuning
+   membesar, kata kunci cyan, sinkron narasi. Tanpa kartu hook.
+7. **Durasi contoh terkunci ±88 detik** (Taipei v6). Rentang kerja
+   mengikuti topik/referensi ±60-100 dtk; yang baku struktur
+   problem-then-solved dan timing segmen sejajar kedua versi.
+8. **Produksi harian dirancang 5 segmen kunci** supaya muat kuota
+   Google Flow gratis (±5 klip/hari, routing di
+   `GENERATE-VIDEO-GRATIS.md`): rancang naskah 5 segmen visual sejak
+   awal (hook cutaway, masalah, part inti, payoff part, penutup
+   loop), bukan memotong video 9 segmen jadi tanggung. Segmen
+   tambahan hanya bila kuota live terbukti ada (Vids/dll).
+9. Label AI = Ya, paid promotion = No (global/etalase). Preview
+   720p dua versi untuk persetujuan eko. **Upload tetap menunggu
+   persetujuan upload terpisah dari eko** — mengunci standar bukan
+   persetujuan upload Taipei atau video berikutnya.
+
+Catatan jujur v6 yang tetap dicatat: segmen penutup masih paling
+beda (sinematik keemasan), resonansi masih pita angin pastel;
+perbaikan berikutnya satu perbaikan terukur per video, standar
+tidak dibuka ulang tanpa keputusan eko.
 
 ## Upgrade visual v3 (pengamatan frame referensi, arahan eko 30 Des 2026 21:01 WIB)
 Eko: visual masih kurang, amati-terapkan-modifikasi dari video referensi,
