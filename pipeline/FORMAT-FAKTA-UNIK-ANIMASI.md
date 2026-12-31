@@ -320,3 +320,25 @@ Contoh: excavator-hydraulic-id/en-v2.mp4. Visual referensi dinilai 3D
 skematis low-poly konsisten (ilustrasi 3D + narasi AI menurut caption
 mereka sendiri), sekeluarga dengan Blender/AI 3D kita; keunggulan mereka
 di hook, label kotak hitam, nomor langkah, dan aliran berwarna.
+
+## Label garis penunjuk + close-up cutaway (excavator v3, 31 Des 2026)
+
+Verdict eko 31 Des 2026 19:28 WIB: label kotak saja belum cukup.
+Standar label part sekarang:
+- Setiap part yang dijelaskan wajib label GARIS PENUNJUK: kotak label
+  (nama part kuning + fungsi masalah/solusi singkat putih) di area atas,
+  garis siku putih ber-outline hitam dari kotak ke TITIK PENANDA cincin
+  cyan persis di part. Satu label aktif per kalimat narasi, berganti
+  mengikuti kalimat. QC frame tiap label: garis utuh, titik menempel di
+  part yang benar, kotak tidak menutup part/subtitle.
+- Label diterjemahkan per versi (EN/ID), nomor langkah 1-5 dipertahankan.
+- Segmen kunci mekanisme dirender close-up cutaway Blender detail
+  (teknik Layout GSSI): gir pompa terlihat berputar, selang transparan
+  aliran oli cyan bergerak di dalam, spool katup bergeser, jarum gauge
+  naik, piston+seal memanjang, tangki transparan + filter + kipas
+  pendingin. Kamera terkunci part yang dijelaskan, orbit pelan.
+- Detail masalah vs solusi terbaca visual: segmen masalah menunjuk beban/
+  part yang bermasalah, segmen solusi menunjuk part yang memecahkannya.
+Contoh: excavator-hydraulic-id/en-v3.mp4, script scene_v3.py +
+make_labels_v3.py di folder klip. Render segmen kunci 720x1280 Eevee
+TAA1: 2 antrean paralel ±35 mnt/segmen, segmen tunggal ±20 mnt.
