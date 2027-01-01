@@ -399,3 +399,27 @@ scene_v5_cut.py + make_labels_v5.py + build_final_v5.py di
 pipeline/blender/. Kekurangan jujur: tetap miniatur low-poly bukan
 fotoreal, tanpa shadow asli, titik label statis sementara kamera
 bergerak.
+
+## Realisme naik + disclosure kecil (excavator v6, 1 Jan 2027)
+
+Verdict eko atas v5: visual buat semirip aslinya, ILUSTRASI 3D kecil
+saja dan rapikan, animasi/kejelasan part/detail dirapikan. Standar:
+- Blender: view transform AgX + Medium High Contrast, warna linear
+  gelap-nyata, material cat worn noise+bump AKTIF, tekstur prosedural
+  tanah/track, bevel tepi kubus besar, langit gradien (tanpa pita
+  kartun, awan/burung/matahari cakram di segmen penuh), ring glow
+  tipis/redup, grade akhir saturation/contrast/gamma + vignette ringan.
+- Disclosure ILUSTRASI 3D / 3D ILLUSTRATION kecil pojok kanan atas
+  (±25px di master 1080, putih 82%, tanpa kotak menonjol), tetap
+  terbaca tapi tidak mengganggu.
+- Label part + inset aliran lebih kecil rapi sejajar, tidak menimpa
+  subtitle/inset; label terakhir WAJIB berhenti sebelum teks penutup
+  muncul (tumpang tindih v5/v6-QC tidak boleh terulang).
+- Ukur sebelum render penuh: shadow tracing Eevee di CPU software GL
+  ±2,5x waktu tes; bila tidak sanggup, pakai bayangan kontak blob +
+  laporkan kompromi jujur, jangan klaim shadow asli. TAA/motion blur
+  sama: ukur, laporkan.
+Contoh: excavator-hydraulic-id/en-v6.mp4, script scene_v6_full.py +
+scene_v6_cut.py + patch_v6.py + make_labels_v6.py + build_final_v6.py
+di pipeline/blender/. Kekurangan jujur: tetap miniatur low-poly bukan
+fotoreal, tanpa shadow asli/motion blur, TAA1 aliasing.
