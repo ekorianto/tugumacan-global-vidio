@@ -370,3 +370,32 @@ Contoh: excavator-hydraulic-id/en-v4.mp4, script scene_v4_full.py +
 scene_v4_cut.py + make_labels_v4.py di pipeline/blender/. Kekurangan
 jujur: miniatur low-poly, langit pita bergaris, bayangan palsu tanpa
 kedalaman asli, detail di bawah referensi Satu Menit Jadi Tau.
+
+## Kejelasan part + animasi seperti asli (excavator v5, 1 Jan 2027)
+
+Verdict eko 1 Jan 2027 08:19 WIB atas v4: animasi buat seperti asli dan
+lebih hidup, detail part penjelasan kurang jelas, penonton harus lihat
+dan paham tidak hanya menonton. Standar naik:
+- Gerakan hidrolik easing smootherstep lambat-berat + overshoot kecil
+  saat menetap; boom melentur halus karena beban, stick lag, slew
+  dengan inersia, selang bergoyang mengikuti boom, operator joystick
+  sinkron, asap knalpot, beacon, debu/tanah runtuh, burung/awan jauh.
+- Kamera push-in pelan ke part aktif, tahan, lalu tarik keluar konteks;
+  jangan push sampai part keluar frame (cek still tengah segmen).
+- Part yang dijelaskan WAJIB menyala: cincin glow cyan-emas pulse
+  mengelilingi part aktif dan berpindah mengikuti urutan penjelasan
+  (mis. piston kecil -> piston luas, filter -> tangki); tepi frame
+  diredupkan vignette supaya mata ke part aktif.
+- Label garis penunjuk besar: nama part + fungsi 3-5 kata, garis tebal
+  ke titik part, nomor langkah. Panah aliran bergerak (OLI>>>/OIL>>>)
+  masuk-keluar part pada segmen cutaway.
+- Inset mini diagram aliran di bawah frame saat cutaway: rantai langkah
+  bernomor, langkah aktif menyala, supaya urutan masalah->solusi
+  terbaca tanpa menghafal narasi.
+- Point light highlight mahal di software GL (render cutaway naik
+  ±1,7x); pakai ring emissive saja di segmen cutaway.
+Contoh: excavator-hydraulic-id/en-v5.mp4, script scene_v5_full.py +
+scene_v5_cut.py + make_labels_v5.py + build_final_v5.py di
+pipeline/blender/. Kekurangan jujur: tetap miniatur low-poly bukan
+fotoreal, tanpa shadow asli, titik label statis sementara kamera
+bergerak.
