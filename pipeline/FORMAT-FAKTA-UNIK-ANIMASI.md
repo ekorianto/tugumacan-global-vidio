@@ -342,3 +342,31 @@ Standar label part sekarang:
 Contoh: excavator-hydraulic-id/en-v3.mp4, script scene_v3.py +
 make_labels_v3.py di folder klip. Render segmen kunci 720x1280 Eevee
 TAA1: 2 antrean paralel ±35 mnt/segmen, segmen tunggal ±20 mnt.
+
+## Detail visual + animasi hidup semua segmen (excavator v4, 1 Jan 2027)
+
+Verdict eko 1 Jan 2027 04:26 WIB atas v3: animasi dan detail visual
+masih kurang. Standar naik, berlaku semua segmen (tidak ada segmen
+"flat" sisa versi lama):
+- Mesin detail penuh: track rantai pad+grouser+roda, gigi/rib/baut
+  bucket, kabin kaca + operator, decal, baut, selang bertekstur,
+  beacon/antena/knalpot.
+- Lingkungan kaya: tebing strata berlapis, batu, debu partikel saat
+  menggali/menuang, kendaraan pendukung detail, jejak ban, cone/barrel,
+  siluet jauh di cutaway.
+- Kedalaman tanpa shadow Eevee penuh (terukur +28 dtk/frame di CPU,
+  ditolak): bayangan kontak palsu, rim light, langit bertingkat,
+  warna jenuh. Material prosedural Layout GSSI di permukaan kunci,
+  permukaan besar flat demi render.
+- Animasi hidup: aksi utama terlihat (menggali/menuang), ayun beban,
+  getar bodi halus, pantulan kendaraan, awan/figur bergerak, kamera
+  dolly/orbit mengikuti part yang dijelaskan.
+- Label garis penunjuk titiknya wajib dicek dari frame render final
+  per label, bukan dari versi sebelumnya.
+- Render CPU: SATU antrean saja (±4,4 dtk/frame 720x1280 Eevee TAA1);
+  dua antrean paralel rebutan CPU dan jauh lebih lambat. Frame sequence
+  resumable wajib (restart runtime memotong render).
+Contoh: excavator-hydraulic-id/en-v4.mp4, script scene_v4_full.py +
+scene_v4_cut.py + make_labels_v4.py di pipeline/blender/. Kekurangan
+jujur: miniatur low-poly, langit pita bergaris, bayangan palsu tanpa
+kedalaman asli, detail di bawah referensi Satu Menit Jadi Tau.
